@@ -34,6 +34,12 @@ var APP_DATA = {
           "pitch": 0.008918414893377857,
           "rotation": 11.780972450961727,
           "target": "1-"
+        },
+        {
+          "yaw": -0.002945660941259476,
+          "pitch": 0.32397270822912105,
+          "rotation": 3.141592653589793,
+          "target": "6-"
         }
       ],
       "infoHotspots": [
@@ -355,8 +361,8 @@ var APP_DATA = {
   "name": "立川市",
   "settings": {
     "mouseViewMode": "drag",
-    "autorotateEnabled": false,
-    "fullscreenButton": false,
-    "viewControlButtons": false
+    "autorotateEnabled": true,
+    "fullscreenButton": true,
+    "viewControlButtons": true
   }
 };
